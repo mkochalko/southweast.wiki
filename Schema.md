@@ -4,23 +4,53 @@
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
 | `username`      | string      |   not null, unique |
+| `name`      | string      |   not null |
+| `email`      | string      |   not null, unique |
 | `password_digest` | string      |    not null |
 | `session_token` | string      |    not null, indexed, unique |
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
+
 
 **flights**
 
 | column name        | data type           | details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
-| `fight_number`      | string      |   not null, unique |
-| `departure_location` | string      |    not null |
-| `arrival_location` | string      |    not null |
+| `departure_city_id` | integer      |    not null, foreign key |
+| `arrival_city_id` | integer      |    not null, foreign key |
 | `departure_time` | integer      |    not null |
-| `date` | integer      |    not null |
+| `date` | datetime      |    not null |
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
+
+* `departure_city_id` references `cities`
+* `arrival_city_id` references `cities`
+
+**trips**
+
+| column name        | data type           | details  |
+| ------------- |:-------------:| -----:|
+| `id`      | integer | not null, primary key |
+| `user_id`      | integer | not null |
+| `trip_number`      | string      |   not null, unique |
+| `departure_flight_num`      | integer      |   not null, foreign key |
+| `arrival_flight_num` | integer      |    optional, foreign key |
+| `created_at` | datetime      |    not null |
+| `updated_at` | datetime      |    not null |
+
+* `user_id` references `users`
+* `departure_flight_num` references `flights`
+* `arrival_flight_num` references `flights`
+
+**cities**
+
+| column name        | data type           | details  |
+| ------------- |:-------------:| -----:|
+| `id`      | integer | not null, primary key |
+| `name`      | string      |   not null, unique |
+| `name_abbreviation` | string      |    not null, unique |
+
 
 **Watch List**
 
