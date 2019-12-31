@@ -8,4 +8,4 @@ Welcome to the full_stack_project wiki!
 
 [Backend Routes](https://github.com/mkochalko/full_stack_project/wiki/Backend-Routes)
 
-[Frontend Routes]()
+[Frontend Routes](https://github.com/mkochalko/full_stack_project/wiki/Frontend-Routes)
