@@ -6,10 +6,10 @@ Southwest, is an airline booking website where you can book flights, update trav
 * Users can use a demo login to try the site
 * Users can not use specific features without being logged in(book flights)
 
-### 3. Book Flights
+### 3. Book Trips
 * Search for flights
 * Book flights 
-* Edit flights
+* Edit Trip
 
 ### 4. User Profile
 * Displays the users flights
