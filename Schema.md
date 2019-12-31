@@ -1,4 +1,4 @@
-**users**
+**Users**
 
 | column name        | data type           | details  |
 | ------------- |:-------------:| -----:|
@@ -12,7 +12,7 @@
 | `updated_at` | datetime      |    not null |
 
 
-**flights**
+**Flights**
 
 | column name        | data type           | details  |
 | ------------- |:-------------:| -----:|
@@ -27,7 +27,7 @@
 * `departure_city_id` references `cities`
 * `arrival_city_id` references `cities`
 
-**trips**
+**Trips**
 
 | column name        | data type           | details  |
 | ------------- |:-------------:| -----:|
@@ -43,7 +43,7 @@
 * `departure_flight_num` references `flights`
 * `arrival_flight_num` references `flights`
 
-**cities**
+**Cities**
 
 | column name        | data type           | details  |
 | ------------- |:-------------:| -----:|
