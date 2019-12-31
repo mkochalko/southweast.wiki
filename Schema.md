@@ -35,7 +35,7 @@
 | `user_id`      | integer | not null |
 | `trip_number`      | string      |   not null, unique |
 | `departure_flight_num`      | integer      |   not null, foreign key |
-| `arrival_flight_num` | integer      |    optional, foreign key |
+| `return_flight_num` | integer      |    optional, foreign key |
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
 
