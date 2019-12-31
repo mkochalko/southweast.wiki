@@ -4,4 +4,4 @@ Welcome to the full_stack_project wiki!
 
 [Sample State](https://github.com/mkochalko/full_stack_project/wiki/Sample-State)
 
-[Schema]()
+[Schema](https://github.com/mkochalko/full_stack_project/wiki/Schema)
