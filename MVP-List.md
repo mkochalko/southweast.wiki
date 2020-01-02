@@ -13,6 +13,7 @@ Southwest, is an airline booking website where you can book flights, update trav
 
 ### 4. User Profile
 * Displays the users flights
+* Displays the users past flights
 * Displays the users watch list
 
 ### 5. Watch List 
