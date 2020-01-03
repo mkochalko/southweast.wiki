@@ -15,6 +15,7 @@ Southwest, is an airline booking website where you can book flights, update trav
 * Search for flights
 * Book flights 
 * Edit Trip
+* Email yourself the Trip Details(Bonus)
 
 ### 5. Watch List (1.5 Days)
 * Users can add flights to their watchlist and track the pricing
@@ -24,3 +25,7 @@ Southwest, is an airline booking website where you can book flights, update trav
 * Update pricing based on proximity of current date/flight date (Bonus)
 
 ### 7. Production README 
+
+### 8. Dark Mode(Bonus)
+
+### 9. Mobile Friendly(Bonus)
