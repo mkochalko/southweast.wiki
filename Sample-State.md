@@ -7,7 +7,7 @@
                 username: "mkochalko",
                 name: "Matt",
                 email: "matt@gmail.com",
-                birthdate: 03/21/1992,
+                birthDate: 03/21/1992,
                 points: 100000,
                 trips: [1, 2, 3],
                 watchList: [4, 5]
@@ -58,8 +58,8 @@
         trips: {
             1: {
                 id: 1,
-                user_id: 1,
-                trip_number: 'GB8352',
+                userId: 1,
+                tripNumber: 'GB8352',
                 departureFlightNumber: 1,
                 returnFlightNumber: 2
             }
@@ -67,8 +67,8 @@
         watchList: {
             1: {
                 id: 1,
-                user_id: 1,
-                trip_id: 1
+                userId: 1,
+                tripId: 1
             }
         }
     },
