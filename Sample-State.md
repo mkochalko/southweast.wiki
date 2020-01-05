@@ -4,9 +4,10 @@
         users: {
             1: {
                 id: 1,
-                username: "Takeoff",
+                username: "mkochalko",
                 name: "Matt",
                 email: "matt@gmail.com",
+                birthdate: 03/21/1992,
                 trips: [1, 2, 3],
                 watchList: [4, 5]
             }
