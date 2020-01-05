@@ -5,7 +5,9 @@
 | `id`      | integer | not null, primary key |
 | `username`      | string      |   not null, unique |
 | `name`      | string      |   not null |
+| `birthdate`      | string      |   not null |
 | `email`      | string      |   not null, unique |
+| `points`      | integer | not null |
 | `password_digest` | string      |    not null |
 | `session_token` | string      |    not null, indexed, unique |
 | `created_at` | datetime      |    not null |
@@ -20,6 +22,7 @@
 | `departure_city_id` | integer      |    not null, foreign key |
 | `arrival_city_id` | integer      |    not null, foreign key |
 | `departure_time` | integer      |    not null |
+| `duration` | integer      |    not null |
 | `date` | datetime      |    not null |
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
@@ -32,7 +35,7 @@
 | column name        | data type           | details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
-| `user_id`      | integer | not null |
+| `user_id`      | integer | not null, foreign key |
 | `trip_number`      | string      |   not null, unique |
 | `departure_flight_num`      | integer      |   not null, foreign key |
 | `return_flight_num` | integer      |    optional, foreign key |
