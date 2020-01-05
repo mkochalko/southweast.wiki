@@ -8,6 +8,7 @@
                 name: "Matt",
                 email: "matt@gmail.com",
                 birthdate: 03/21/1992,
+                points: 100000,
                 trips: [1, 2, 3],
                 watchList: [4, 5]
             }
@@ -16,22 +17,26 @@
             1: {
                 id: 1,
                 name: 'San Francisco',
-                nameAbbreviation: 'SFO'
+                nameAbbreviation: 'SFO',
+                flights: [1]
             }
             2: {
                 id: 2,
                 name: 'San Diego',
-                nameAbbreviation: 'SAN'
+                nameAbbreviation: 'SAN',
+                flights: [2]
             }
             3: {
                 id: 3,
                 name: 'Los Angeles',
-                nameAbbreviation: 'LAX'
+                nameAbbreviation: 'LAX',
+                flights: []
             }
             4: {
                 id: 4,
                 name: 'Denver',
-                nameAbbreviation: 'DEN'
+                nameAbbreviation: 'DEN',
+                flights: []
             }
         };
         flights: {
