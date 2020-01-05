@@ -19,10 +19,11 @@ Southwest, is an airline booking website where you can book flights, update trav
 
 ### 5. Watch List (1.5 Days)
 * Users can add flights to their watchlist and track the pricing
+* Watch list displays on Users profile
 
 ### 6. Flight Pricing (2 Days)
-* Create pricing for different flights based on distance
-* Update pricing based on proximity of current date/flight date (Bonus)
+* Create pricing for different flights
+* Implement flights API for pricing
 
 ### 7. Production README 
 
