@@ -61,7 +61,7 @@
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
 | `user_id`      | integer      |   not null, indexed, foreign key |
-| `flight_id` | integer      |    not null, index, foreign key |
+| `flight_id` | integer      |    not null, indexed, foreign key |
 
 * `user_id` references `users`
 * `flight_id` references `flights`
