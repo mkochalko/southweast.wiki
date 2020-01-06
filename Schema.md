@@ -4,8 +4,15 @@
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
 | `username`      | string      |   not null, unique |
-| `name`      | string      |   not null |
+| `first_name`      | string      |   not null |
+| `middle_name`      | string      |   optional |
+| `last_name`      | string      |   not null |
 | `birthdate`      | date      |   not null |
+| `street_address`      | string      |   not null |
+| `city`      | string      |   not null |
+| `state`      | string      |   not null |
+| `zip_code`      | integer      |   not null |
+| `phone_number`      | integer      |   not null |
 | `email`      | string      |   not null, unique |
 | `points`      | integer | not null |
 | `password_digest` | string      |    not null |
