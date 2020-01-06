@@ -1,4 +1,4 @@
-Welcome to the full_stack_project wiki!
+Welcome to my App Academy Full Stack Project wiki! The links below will take you to the information pages for my duplication of the Southwest Airlines website!
 
 * [MVP List](https://github.com/mkochalko/full_stack_project/wiki/MVP-List)
 
