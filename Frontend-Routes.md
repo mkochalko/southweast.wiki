@@ -9,9 +9,6 @@ The following routes, defined in `App`, will render components between the `NavB
 * `/`
   * `Splash`
 
-* `/login`
-  * `SessionForm`
-
 * `/signup`
   * `SessionForm`
 
