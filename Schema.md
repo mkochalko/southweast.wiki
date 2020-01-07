@@ -8,7 +8,7 @@
 | `middle_name`      | string      |   optional |
 | `last_name`      | string      |   not null |
 | `birthdate`      | date      |   not null |
-| `street_address`      | string      |   not null |
+| `address`      | string      |   not null |
 | `city`      | string      |   not null |
 | `state`      | string      |   not null |
 | `zip_code`      | integer      |   not null |
