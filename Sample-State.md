@@ -5,7 +5,13 @@
             1: {
                 id: 1,
                 username: "mkochalko",
-                name: "Matt",
+                firstName: "Matt",
+                lastName: "K",
+                address: "123 House St."
+                city: "Homesville"
+                state: "California"
+                zipCode: 94000
+                phoneNumber: "18005557777"
                 email: "matt@gmail.com",
                 birthDate: 03/21/1992,
                 points: 100000,
