@@ -1,4 +1,4 @@
-# SouthWeast
+## SouthWeast
 
 Welcome to the SouthWeast wiki! The links below will take you to the information pages for my clone of the Southwest Airlines website!
 
