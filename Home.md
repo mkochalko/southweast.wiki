@@ -1,6 +1,6 @@
 # SouthWeast
 
-Welcome to my App Academy Full Stack Project wiki! The links below will take you to the information pages for my duplication of the Southwest Airlines website!
+Welcome to the SouthWeast wiki! The links below will take you to the information pages for my clone of the Southwest Airlines website!
 
 * [Backend Routes](https://github.com/mkochalko/full_stack_project/wiki/Backend-Routes)
 * [Frontend Routes](https://github.com/mkochalko/full_stack_project/wiki/Frontend-Routes)
