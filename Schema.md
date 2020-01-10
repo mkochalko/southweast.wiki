@@ -49,8 +49,8 @@
 | `updated_at` | datetime      |    not null |
 
 * `user_id` references `users`
-* `departure_flight_num` references `flights`
-* `arrival_flight_num` references `flights`
+* `departure_flight_id` references `flights`
+* `arrival_flight_id` references `flights`
 
 ## `cities`
 
