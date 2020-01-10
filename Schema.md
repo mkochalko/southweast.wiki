@@ -30,6 +30,7 @@
 | `arrival_city_id` | integer      |    not null, foreign key |
 | `departure_datetime` | datetime      |    not null |
 | `duration` | integer      |    not null |
+| `passengers` | integer      |    not null |
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
 
