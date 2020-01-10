@@ -65,9 +65,9 @@
             1: {
                 id: 1,
                 userId: 1,
-                tripNumber: 'GB8352',
-                departureFlightNumber: 1,
-                returnFlightNumber: 2
+                tripCode: 'GB8352',
+                departureFlightId: 1,
+                returnFlightId: 2
             }
         },
         watchList: {
