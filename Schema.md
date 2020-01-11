@@ -28,7 +28,8 @@
 | `id`      | integer | not null, primary key |
 | `departure_city_id` | integer      |    not null, foreign key |
 | `arrival_city_id` | integer      |    not null, foreign key |
-| `departure_datetime` | datetime      |    not null |
+| `departure_date` | date      |    not null |
+| `departure_time` | time      |    not null |
 | `duration` | integer      |    not null |
 | `passengers` | integer      |    not null |
 | `created_at` | datetime      |    not null |
