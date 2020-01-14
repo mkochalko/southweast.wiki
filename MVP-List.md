@@ -10,7 +10,6 @@ Southwest, is an airline booking website where you can book flights, update trav
 * Displays the users information
 * Displays the users flights
 * Displays the users past flights
-* Displays the users watch list
 * Displays the users points available to book flights with (Bonus)
 
 ### 4. Book Trips (2.5 Days 1/13/20)
