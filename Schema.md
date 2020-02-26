@@ -26,17 +26,14 @@
 | column name        | data type           | details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
-| `departure_city_id` | integer      |    not null, foreign key |
-| `arrival_city_id` | integer      |    not null, foreign key |
+| `departure_city_id` | string      |    not null |
+| `arrival_city_id` | string      |    not nully |
 | `departure_date` | date      |    not null |
 | `departure_time` | time      |    not null |
 | `duration` | integer      |    not null |
 | `passengers` | integer      |    not null |
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
-
-* `departure_city_id` references `cities`
-* `arrival_city_id` references `cities`
 
 ## `trips`
 
@@ -53,15 +50,6 @@
 * `user_id` references `users`
 * `departure_flight_id` references `flights`
 * `arrival_flight_id` references `flights`
-
-## `cities`
-
-| column name        | data type           | details  |
-| ------------- |:-------------:| -----:|
-| `id`      | integer | not null, primary key |
-| `name`      | string      |   not null, unique |
-| `name_abbreviation` | string      |    not null, unique |
-
 
 ## `watch list`
 
