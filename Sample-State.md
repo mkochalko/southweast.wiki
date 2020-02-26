@@ -18,45 +18,19 @@
                 trips: [1, 2, 3],
                 watchList: [4, 5]
             }
-        }, 
-        cities: {
-            1: {
-                id: 1,
-                name: 'San Francisco',
-                nameAbbreviation: 'SFO',
-                flights: [1]
-            }
-            2: {
-                id: 2,
-                name: 'San Diego',
-                nameAbbreviation: 'SAN',
-                flights: [2]
-            }
-            3: {
-                id: 3,
-                name: 'Los Angeles',
-                nameAbbreviation: 'LAX',
-                flights: []
-            }
-            4: {
-                id: 4,
-                name: 'Denver',
-                nameAbbreviation: 'DEN',
-                flights: []
-            }
-        };
+        },
         flights: {
             1: {
                 id: 1,
-                departureCity: 2,
-                arrivalCity: 1,
+                departureCity: 'SAN',
+                arrivalCity: 'SFO',
                 departureTime: "10:35AM",
                 date: "01/15/2020"
             }
             2: {
                 id: 2,
-                departureCity: 1,
-                arrivalCity: 2,
+                departureCity: 'SFO',
+                arrivalCity: 'SAN',
                 departureTime: "02:35PM",
                 date: "01/18/2020"
             }
